@@ -3,6 +3,8 @@
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/UI_Toolkit-575757?style=for-the-badge&logo=unity&logoColor=white" alt="UI Toolkit">
+  <img src="https://img.shields.io/badge/Ollama%20%7C%20LLMs-8A2BE2?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama AI">
+  <img src="https://img.shields.io/badge/Automation_&_CI/CD-FF6F00?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automation">
 </p>
 
 # Hi, I'm Jonathan Barenco (Panzadabira)
