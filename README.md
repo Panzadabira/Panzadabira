@@ -48,6 +48,13 @@ Born from my own projects: it finds unused scripts, event subscriptions that are
 
 ---
 
+## Lab
+
+### Panza Agency
+My experiment with a team of AI agents for game development (code, testing, art, devlogs), written in Python and driven from Telegram. Work in progress, currently on pause.
+
+---
+
 ## Side projects
 
 - **[Necro Orde](https://panzadabira.github.io/necro-command/)**: an undead and horde manager for D&D 5e, for phone and tablet.
